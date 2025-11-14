@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Intrusion Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <img src="https://i.postimg.cc/C5S2pC9w/u-Yll-Xizn-SNeow-Vrf-Cz-Nd6g.webp" alt="Image">
+    <div class="container">
+        <h1>Network Intrusion Detection</h1>
+        <form action="/predict" method="post">
+            <div class="input-box">
+                <label for="duration">Duration</label>
+                <input type="number" name="duration" id="duration" required>
+            </div>
+            <div class="input-box">
+                <label for="protocol_type">Protocol Type</label>
+                <select name="protocol_type" id="protocol_type" required>
+                    <option value="0">TCP</option>
+                    <option value="1">UDP</option>
+                    <option value="2">ICMP</option>
+                </select>
+            </div>
+            <div class="input-box">
+                <label for="src_bytes">Source Bytes</label>
+                <input type="number" name="src_bytes" id="src_bytes" required>
+            </div>
+            <div class="input-box">
+                <label for="dst_bytes">Destination Bytes</label>
+                <input type="number" name="dst_bytes" id="dst_bytes" required>
+            </div>
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
